@@ -1,0 +1,6 @@
+# 本项目仅使用 Python 标准库，无第三方运行时依赖。
+# 要求 Python >= 3.9（开发与测试环境：Python 3.15.2，macOS）。
+#
+# 如需在隔离内网做额外的代码检查/测试，可选用（非必需）：
+#   pytest        # 也可直接用标准库 unittest：
+#                 # python3 -m unittest discover -s tests -t .

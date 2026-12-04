@@ -1,0 +1,92 @@
+{
+  "site_id": "qingquan",
+  "name": "青泉遗址（简化教学数据）",
+  "description": "虚构的教学遗址：四层地层自下而上为第④层(U4)、第③层(U3)、第②层贝丘层(U2)、第①层(U1)；另有 H1 晚期灰坑开口于地表并向下打破第①、②层。所有测年数值均为配合简化曲线设计的虚构数据，不代表真实考古遗址。",
+  "curve": "data/calibration_curve_simple.csv",
+  "curve_name": "简化校准曲线（教学段·含平台与回摆）",
+  "alpha": 0.05,
+  "agreement_threshold": 55.0,
+  "units": [
+    {
+      "id": "U4",
+      "name": "第④层·早期居住面",
+      "order": 4,
+      "period_hint": "早期（底层）",
+      "samples": [
+        {
+          "id": "Q11",
+          "name": "炭屑",
+          "material": "木炭/炭屑",
+          "age_bp": 1798,
+          "sigma": 30,
+          "note": "底层居住面火塘炭屑；其测年值落在曲线平台-回摆能级上，单样校准给出三段不相连区间。"
+        }
+      ]
+    },
+    {
+      "id": "U3",
+      "name": "第③层·灰坑堆积",
+      "order": 3,
+      "period_hint": "中期",
+      "samples": [
+        {"id": "Q12", "name": "木炭", "material": "木炭", "age_bp": 1700, "sigma": 28, "note": "同一灰坑内三个样品之一"},
+        {"id": "Q13", "name": "木炭", "material": "木炭", "age_bp": 1735, "sigma": 26, "note": "同一灰坑内三个样品之一"},
+        {"id": "Q14", "name": "炭化种子", "material": "炭化植物种子", "age_bp": 1725, "sigma": 35, "note": "同一灰坑内三个样品之一"}
+      ]
+    },
+    {
+      "id": "U2",
+      "name": "第②层·贝丘层",
+      "order": 2,
+      "period_hint": "中晚期（海洋生业）",
+      "samples": [
+        {
+          "id": "Q15",
+          "name": "贝壳",
+          "material": "贝壳",
+          "age_bp": 1540,
+          "sigma": 30,
+          "reservoir": {"r_global": 400, "delta_r": -90, "delta_r_sigma": 30},
+          "note": "贝丘层出土牡蛎壳；区域 ΔR 取 -90±30 年（教学假设值）。"
+        },
+        {
+          "id": "Q16",
+          "name": "鱼骨",
+          "material": "鱼骨",
+          "age_bp": 1500,
+          "sigma": 34,
+          "reservoir": {"r_global": 400, "delta_r": -90, "delta_r_sigma": 30},
+          "note": "贝丘层出土鱼骨；与贝壳共用同一区域海洋储存库校正参数。"
+        },
+        {
+          "id": "Q20",
+          "name": "木炭",
+          "material": "木炭",
+          "age_bp": 700,
+          "sigma": 30,
+          "note": "田野记录出自第②层，但采样点紧邻 H1 晚期灰坑扰动带，疑似后期侵入。"
+        }
+      ]
+    },
+    {
+      "id": "U1",
+      "name": "第①层·晚期地层",
+      "order": 1,
+      "period_hint": "晚期（顶层）",
+      "samples": [
+        {"id": "Q17", "name": "木炭", "material": "木炭", "age_bp": 1040, "sigma": 25, "note": "顶层灰填土中木炭，层位关系清楚。"},
+        {
+          "id": "Q18",
+          "name": "木炭",
+          "material": "木炭",
+          "age_bp": 1990,
+          "sigma": 30,
+          "note": "同层另一件木炭，年代明显偏老；疑似早期老炭经扰动再沉积（早期残留）。"
+        }
+      ]
+    }
+  ],
+  "features": [
+    {"id": "H1", "name": "H1 晚期灰坑", "description": "开口于现代地表，向下打破第①层与第②层；坑内包含晚期陶片。Q20 采样位置距 H1 坑壁约 0.3 米。"}
+  ]
+}

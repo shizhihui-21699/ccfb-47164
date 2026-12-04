@@ -1,0 +1,11 @@
+# 碳十四测年助手依赖说明
+#
+# 本项目刻意保持零第三方依赖：校准/HPD、卡方检验（正则化不完全伽马）、
+# 贝叶斯序列网格 DP、CLI、内网模型 HTTP 适配器全部使用 Python 标准库，
+# 可直接在隔离内网的 Python 3.9+ 环境运行，无需 pip install。
+#
+# 验证环境：Python 3.15.2（macOS），38 个 unittest 全部通过。
+#
+# 若未来接入真实模型 SDK（而非 OpenAI 兼容 HTTP 接口），可在此声明，例如：
+# openai>=1.0
+# requests>=2.31
